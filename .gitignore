@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+link-report.txt

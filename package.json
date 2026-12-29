@@ -1,0 +1,10 @@
+{
+  "name": "arnabx-ai-agent-hub",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Community-maintained directory of AI agents, frameworks and automation resources.",
+  "scripts": {
+    "validate": "node scripts/validate.js"
+  },
+  "license": "MIT"
+}

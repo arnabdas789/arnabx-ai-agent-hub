@@ -1,0 +1,23 @@
+[
+  {
+    "name": "LangGraph",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "category": "agent-framework",
+    "description": "Build stateful, controllable AI agent workflows.",
+    "license": "MIT"
+  },
+  {
+    "name": "CrewAI",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "category": "agent-framework",
+    "description": "Framework for orchestrating collaborative AI agents.",
+    "license": "MIT"
+  },
+  {
+    "name": "Microsoft AutoGen",
+    "url": "https://github.com/microsoft/autogen",
+    "category": "agent-framework",
+    "description": "Framework for building multi-agent AI applications.",
+    "license": "MIT"
+  }
+]

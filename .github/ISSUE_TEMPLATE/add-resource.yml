@@ -1,0 +1,22 @@
+name: Suggest an AI Resource
+description: Suggest a useful AI agent or framework.
+title: "[Resource]: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Why is it useful?
+    validations:
+      required: true
