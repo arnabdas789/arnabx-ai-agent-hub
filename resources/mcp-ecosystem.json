@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Model Context Protocol",
+    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+    "category": "mcp-ecosystem",
+    "description": "Protocol connecting AI apps with tools and data."
+  },
+  {
+    "name": "MCP Servers",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "category": "mcp-ecosystem",
+    "description": "Reference MCP server implementations."
+  },
+  {
+    "name": "MCP Inspector",
+    "url": "https://github.com/modelcontextprotocol/inspector",
+    "category": "mcp-ecosystem",
+    "description": "Inspect and debug MCP servers."
+  },
+  {
+    "name": "MCP TypeScript SDK",
+    "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+    "category": "mcp-ecosystem",
+    "description": "TypeScript SDK for MCP."
+  },
+  {
+    "name": "MCP Python SDK",
+    "url": "https://github.com/modelcontextprotocol/python-sdk",
+    "category": "mcp-ecosystem",
+    "description": "Python SDK for MCP."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Arize Phoenix",
+    "url": "https://github.com/Arize-ai/phoenix",
+    "category": "evaluation-observability",
+    "description": "AI tracing and evaluation."
+  },
+  {
+    "name": "Langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "category": "evaluation-observability",
+    "description": "LLM observability and tracing."
+  },
+  {
+    "name": "Ragas",
+    "url": "https://github.com/explodinggradients/ragas",
+    "category": "evaluation-observability",
+    "description": "RAG evaluation."
+  },
+  {
+    "name": "promptfoo",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "category": "evaluation-observability",
+    "description": "Prompt and LLM testing."
+  },
+  {
+    "name": "DeepEval",
+    "url": "https://github.com/confident-ai/deepeval",
+    "category": "evaluation-observability",
+    "description": "Automated LLM evaluation."
+  }
+]

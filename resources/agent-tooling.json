@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "category": "agent-tooling",
+    "description": "Browser automation and testing."
+  },
+  {
+    "name": "Browser Use",
+    "url": "https://github.com/browser-use/browser-use",
+    "category": "agent-tooling",
+    "description": "Browser interaction for AI agents."
+  },
+  {
+    "name": "LiteLLM",
+    "url": "https://github.com/BerriAI/litellm",
+    "category": "agent-tooling",
+    "description": "Unified interface for LLM providers."
+  },
+  {
+    "name": "Instructor",
+    "url": "https://github.com/567-labs/instructor",
+    "category": "agent-tooling",
+    "description": "Structured LLM outputs."
+  },
+  {
+    "name": "LangChain",
+    "url": "https://github.com/langchain-ai/langchain",
+    "category": "agent-tooling",
+    "description": "LLM application components."
+  }
+]
