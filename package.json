@@ -4,7 +4,9 @@
   "private": false,
   "description": "Community-maintained directory of AI agents, frameworks and automation resources.",
   "scripts": {
-    "validate": "node scripts/validate.js"
+    "validate": "node scripts/validate.js",
+    "audit:resources": "node scripts/audit-resources.js",
+    "test:audit": "node --test tests/*.test.js"
   },
   "license": "MIT"
 }
