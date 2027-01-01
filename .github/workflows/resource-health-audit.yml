@@ -1,0 +1,61 @@
+name: Resource Health Audit
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: resource-health-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    name: Validate and audit resources
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    env:
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate resource catalogs
+        run: npm run validate
+
+      - name: Run audit tests
+        run: npm run test:audit
+
+      - name: Run live resource health audit
+        run: npm run audit:resources
+
+      - name: Publish audit summary
+        shell: bash
+        run: |
+          REPORT=$(find reports -maxdepth 1 -type f \
+            -name 'resource-audit-*.md' | sort | tail -n 1)
+
+          test -n "$REPORT"
+          cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: resource-health-audit-${{ github.run_number }}
+          path: |
+            reports/resource-audit-*.json
+            reports/resource-audit-*.md
+          if-no-files-found: error
+          retention-days: 30
