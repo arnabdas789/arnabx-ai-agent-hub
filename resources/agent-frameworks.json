@@ -2,22 +2,55 @@
   {
     "name": "LangGraph",
     "url": "https://github.com/langchain-ai/langgraph",
-    "category": "agent-framework",
-    "description": "Build stateful, controllable AI agent workflows.",
-    "license": "MIT"
+    "category": "agent-frameworks",
+    "description": "Stateful AI agent workflows."
   },
   {
     "name": "CrewAI",
     "url": "https://github.com/crewAIInc/crewAI",
-    "category": "agent-framework",
-    "description": "Framework for orchestrating collaborative AI agents.",
-    "license": "MIT"
+    "category": "agent-frameworks",
+    "description": "Collaborative AI agent orchestration."
   },
   {
     "name": "Microsoft AutoGen",
     "url": "https://github.com/microsoft/autogen",
-    "category": "agent-framework",
-    "description": "Framework for building multi-agent AI applications.",
-    "license": "MIT"
+    "category": "agent-frameworks",
+    "description": "Multi-agent application framework."
+  },
+  {
+    "name": "Microsoft Agent Framework",
+    "url": "https://github.com/microsoft/agent-framework",
+    "category": "agent-frameworks",
+    "description": "Agent and workflow orchestration."
+  },
+  {
+    "name": "OpenAI Agents SDK",
+    "url": "https://github.com/openai/openai-agents-python",
+    "category": "agent-frameworks",
+    "description": "Agents, tools and handoffs."
+  },
+  {
+    "name": "Google ADK",
+    "url": "https://github.com/google/adk-python",
+    "category": "agent-frameworks",
+    "description": "Toolkit for developing AI agents."
+  },
+  {
+    "name": "Pydantic AI",
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "category": "agent-frameworks",
+    "description": "Typed AI agent applications."
+  },
+  {
+    "name": "LlamaIndex",
+    "url": "https://github.com/run-llama/llama_index",
+    "category": "agent-frameworks",
+    "description": "Context-augmented AI applications."
+  },
+  {
+    "name": "Hugging Face smolagents",
+    "url": "https://github.com/huggingface/smolagents",
+    "category": "agent-frameworks",
+    "description": "Lightweight tool-using agents."
   }
 ]
