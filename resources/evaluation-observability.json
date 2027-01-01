@@ -13,7 +13,7 @@
   },
   {
     "name": "Ragas",
-    "url": "https://github.com/explodinggradients/ragas",
+    "url": "https://github.com/vibrantlabsai/ragas",
     "category": "evaluation-observability",
     "description": "RAG evaluation."
   },

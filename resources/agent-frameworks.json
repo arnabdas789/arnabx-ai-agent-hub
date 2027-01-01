@@ -15,7 +15,7 @@
     "name": "Microsoft AutoGen",
     "url": "https://github.com/microsoft/autogen",
     "category": "agent-frameworks",
-    "description": "Multi-agent application framework."
+    "description": "Archived Microsoft multi-agent framework; historical reference only. New projects should use Microsoft Agent Framework."
   },
   {
     "name": "Microsoft Agent Framework",
