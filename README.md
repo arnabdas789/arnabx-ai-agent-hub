@@ -38,6 +38,50 @@ Requirements: Node.js 20 or later.
 
 The AI OS is experimental. Its task API currently requires an AI provider integration. It is not advertised as a production-ready agent execution service.
 
+
+## Resource Health Audit
+
+Run `npm run audit:resources` to audit all 24 catalog resources.
+
+Timestamped JSON and Markdown reports are generated in `reports/`. Generated reports are excluded from Git.
+
+### Audit checks
+- GitHub URL and API availability.
+- Canonical repository name and last push timestamp.
+- Archived status and upstream description comparison.
+
+### Example JSON report
+```json
+{
+  "total": 24,
+  "flagged": 1,
+  "name": "Microsoft AutoGen",
+  "archived": true,
+  "flags": ["REPOSITORY_ARCHIVED"]
+}
+```
+
+### Example Markdown report
+| Resource | HTTP | API | Archived | Flag |
+|---|---:|---:|---|---|
+| LangGraph | 200 | 200 | No | None |
+| Microsoft AutoGen | 200 | 200 | Yes | REPOSITORY_ARCHIVED |
+
+### Archived-resource warning
+
+Archived repositories are read-only and no longer actively maintained. They may remain useful as historical references, but contributors should evaluate maintenance and migration options before adopting them.
+
+Microsoft AutoGen is archived. For new Microsoft agent projects, consider Microsoft Agent Framework. An archived warning does not mean the code is malicious or unusable.
+
+### Audit flags
+- `REPOSITORY_ARCHIVED`: repository is archived.
+- `GITHUB_API_UNAVAILABLE`: API metadata could not be verified.
+- `WEB_URL_UNAVAILABLE_OR_BLOCKED`: URL check failed or was blocked.
+- `CANONICAL_NAME_MISMATCH`: canonical repository name differs.
+- `NOT_A_GITHUB_ROOT_URL`: URL is not a GitHub repository root.
+
+Network failures are review warnings, not proof that a repository was deleted.
+
 ## Validation
 
 Run `npm run validate` to check catalog structure, required fields, URLs, and duplicate entries.
