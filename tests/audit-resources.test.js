@@ -58,7 +58,28 @@ test("invalid repository URL is flagged without a network request", async () => 
   assert.ok(result.flags.includes("NOT_A_GITHUB_ROOT_URL"));
 });
 
-test("archived repository is correctly flagged", async () => {
+test("unexpected archived repository is flagged", async () => {
+  mockFetch(200, {
+    full_name: "example/project",
+    archived: true,
+    pushed_at: "2026-11-20T00:00:00Z",
+    description: "Archived project"
+  });
+
+  try {
+    const result = await inspect({
+      name: "Example Project",
+      url: "https://github.com/example/project",
+      description: "Active project"
+    }, "agent-frameworks.json");
+
+    assert.ok(result.flags.includes("REPOSITORY_ARCHIVED"));
+  } finally {
+    global.fetch = originalFetch;
+  }
+});
+
+test("documented historical archive is not flagged", async () => {
   mockFetch(200, {
     full_name: "microsoft/autogen",
     archived: true,
@@ -70,11 +91,11 @@ test("archived repository is correctly flagged", async () => {
     const result = await inspect({
       name: "Microsoft AutoGen",
       url: "https://github.com/microsoft/autogen",
-      description: "Historical reference"
+      description: "Archived Microsoft framework; historical reference only."
     }, "agent-frameworks.json");
 
-    assert.ok(result.flags.includes("REPOSITORY_ARCHIVED"));
-    assert.equal(result.apiStatus, 200);
+    assert.ok(!result.flags.includes("REPOSITORY_ARCHIVED"));
+    assert.equal(result.archived, true);
   } finally {
     global.fetch = originalFetch;
   }
