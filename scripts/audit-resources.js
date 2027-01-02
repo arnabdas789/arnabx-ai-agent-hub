@@ -91,7 +91,14 @@ async function inspect(item, file) {
 
   if (!web.ok) flags.push("WEB_URL_UNAVAILABLE_OR_BLOCKED");
   if (!api.ok) flags.push("GITHUB_API_UNAVAILABLE");
-  if (metadata?.archived) flags.push("REPOSITORY_ARCHIVED");
+  const description = (item.description || "").toLowerCase();
+  const documentedArchive =
+    description.includes("archived") &&
+    description.includes("historical reference");
+
+  if (metadata?.archived && !documentedArchive) {
+    flags.push("REPOSITORY_ARCHIVED");
+  }
 
   if (metadata && metadata.full_name.toLowerCase() !==
       `${owner}/${repo}`.toLowerCase()) {
