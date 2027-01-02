@@ -1,14 +1,12 @@
 {
-  "project": "arnabx-ai-agent-hub",
+  "repo": "arnabx-ai-agent-hub",
   "owner": "arnabdas789",
-  "upgrade_step": "3/60",
-  "timestamp": "2027-01-02 13:54:39 IST",
-  "metrics": {
-    "files": 30,
-    "lines": 1542,
-    "py_files": 0,
-    "web_files": 9,
-    "merkle": "9CEC58A6F6922A29"
-  },
-  "health_score": "100/100"
+  "pass": 1,
+  "timestamp": "2027-01-02 14:00:49 IST",
+  "files": 32,
+  "lines": 1558,
+  "python_ast_nodes": 0,
+  "js_functions": 41,
+  "security_warnings": 1,
+  "merkle_seal": "CF753A47A8E21170"
 }
